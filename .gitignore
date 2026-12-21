@@ -1,0 +1,25 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (tests only; the agent itself has no dependencies)
+node_modules/
+npm-debug.log*
+
+# Local field notes and exports (local-first data stays on your device)
+notes/
+exports/
+*.local.md
+
+# Build and cache output
+dist/
+.cache/
+coverage/
